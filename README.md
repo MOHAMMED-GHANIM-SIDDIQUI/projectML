@@ -14,12 +14,24 @@ This repo is best understood as a learning archive and breadth signal. The noteb
 
 | Area | Notebook |
 |---|---|
-| Regression | `ML_Project_Gold_Price_Prediction.ipynb`, `ML_Project_House_Price_Prediction.ipynb`, `ML_Project_Car_Price_Prediction.ipynb`, `ml_task_housing.ipynb` |
-| Classification | `ML_Project_Diabetes_Prediction.ipynb`, `ML_Project_Heart_Disease_Prediction.ipynb`, `ML_Project_Loan_Status_Prediction.ipynb`, `ML_Project_Wine_Quality_Prediction.ipynb`, `ML_PROJECT_Autism_Preidiction.ipynb`, `ML_PROJECT_Rainfall_Prediction.ipynb` |
-| NLP | `ML_Project_Fake_News_Prediction.ipynb`, `DL_Project_IMDB_reviews_Sentiment_Analysis_LSTM.ipynb` |
-| Computer Vision | `Plant_Disease_Prediction_CNN_Image_Classifier.ipynb`, `DL_Project_face_Mask_Detection_using_CNN.ipynb`, `OCR.ipynb` |
-| Customer Analytics | `Customer_Churn_Prediction_using_ML.ipynb` |
-| RAG | `RAG_CONSTITUTION.ipynb` |
+| Regression | `notebooks/regression/gold_price_prediction.ipynb`, `notebooks/regression/house_price_prediction.ipynb`, `notebooks/regression/car_price_prediction.ipynb`, `notebooks/regression/housing_task.ipynb` |
+| Classification | `notebooks/classification/diabetes_prediction.ipynb`, `notebooks/classification/heart_disease_prediction.ipynb`, `notebooks/classification/loan_status_prediction.ipynb`, `notebooks/classification/wine_quality_prediction.ipynb`, `notebooks/classification/autism_prediction.ipynb`, `notebooks/classification/rainfall_prediction.ipynb`, `notebooks/classification/customer_churn_prediction.ipynb` |
+| NLP | `notebooks/nlp/fake_news_prediction.ipynb`, `notebooks/nlp/imdb_sentiment_lstm.ipynb` |
+| Computer Vision | `notebooks/computer_vision/plant_disease_cnn.ipynb`, `notebooks/computer_vision/face_mask_detection_cnn.ipynb`, `notebooks/computer_vision/ocr.ipynb` |
+| RAG | `notebooks/rag/constitution_rag.ipynb` |
+
+## Project Structure
+
+```text
+projectML/
+|-- README.md
+`-- notebooks/
+    |-- classification/
+    |-- computer_vision/
+    |-- nlp/
+    |-- rag/
+    `-- regression/
+```
 
 ## Architecture Pattern
 
@@ -54,7 +66,7 @@ For deep learning notebooks, install the framework needed by that notebook, such
 ## Portfolio Upgrade Path
 
 1. Pick the strongest 3 notebooks.
-2. Move each into its own repository or subfolder.
+2. Move each into a production-style subfolder or standalone repository.
 3. Add dataset source, problem statement, metrics, and model card.
 4. Add a clean `src/` pipeline and small Streamlit/FastAPI demo.
 5. Add tests for preprocessing and prediction logic.
@@ -71,6 +83,7 @@ jupyter notebook
 - Convert strongest notebooks into production-style projects
 - Add data-source citations
 - Add environment files for grouped notebook families
+- Add `docs/model-cards/` for the strongest projects
 
 ## License
 
