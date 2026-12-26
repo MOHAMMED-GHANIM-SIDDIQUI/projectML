@@ -1,3 +1,5 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/notebooks-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/MOHAMMED-GHANIM-SIDDIQUI/main/assets/notebooks-light.svg" width="100%" alt="ML notebooks"></picture>
+
 # ProjectML Notebook Portfolio
 
 ![Python](https://img.shields.io/badge/Python-Notebook%20Portfolio-3776AB?style=for-the-badge&logo=python&logoColor=white)
